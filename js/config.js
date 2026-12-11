@@ -3,7 +3,7 @@
 // ============================================================
 
 // URL ของ Google Apps Script Web App (Deploy > Manage deployments)
-const API_URL = 'https://script.google.com/macros/s/AKfycbxjl2-P7ia1wsrY_ptExFJWUWI4VUU8GKL9-XYujPSt-0TNAuEXNRw-VLibzq9cH0o/exec';
+const API_URL = 'https://script.google.com/macros/s/AKfycbzkDOBBuhB-erTc_36OJ3kqVpUE7mh1JpEmSwDfVJMXgpALiLPZ40c470dBODmPQZVOsA/exec';
 
 const APP = {
   title: 'ระบบประกาศผลคะแนน',
